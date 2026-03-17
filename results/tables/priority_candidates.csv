@@ -1,0 +1,55 @@
+compound,max_reversal_score,n_clusters,clusters,best_cluster,best_cluster_celltype,hits_telangiectasia,hits_ssc,hits_angiogenesis,novelty_tier,moa,priority_score
+WZ-3105,30.09718351861015,15,"12,13,14,15,16,17,18,19,20,21,22,23,3,4,8",19,capillary_EC,0,0,0,NOVEL_ALL,SRC/ABL inhibitor,1354.4
+CGP-60474,27.97172793497194,11,"12,13,14,16,17,20,21,22,23,3,4",20,capillary_EC_mixed,0,0,0,NOVEL_ALL,CDK1/2 inhibitor,923.1
+PF-431396,25.64811402748775,8,"11,13,15,16,19,20,23,7",20,capillary_EC_mixed,0,0,0,NOVEL_ALL,FAK/PYK2 inhibitor,615.6
+PD-0325901,29.70892581251466,13,"11,12,13,15,17,18,19,22,3,5,6,7,9",5,av_malformation_mixed,0,0,2,NOVEL_TELANGIECTASIA,MEK1/2 inhibitor,579.3
+QL-XII-47,30.46680425418716,6,"0,10,18,2,20,4",10,pericyte,0,0,0,NOVEL_ALL,MELK/FLT3 inhibitor,548.4
+AS-605240,31.815936584595264,11,"11,14,15,17,19,21,3,5,6,7,9",9,venous_EC,0,0,2,NOVEL_TELANGIECTASIA,PI3K-gamma inhibitor,525.0
+mitoxantrone,32.9560620093413,14,"0,1,10,13,14,15,16,18,20,21,5,6,7,8",10,pericyte,15,4,47,KNOWN,Topoisomerase II inhibitor,461.4
+WZ-4-145,25.43812351049512,6,"11,13,14,16,22,9",9,venous_EC,0,0,0,NOVEL_ALL,CDK8 inhibitor,457.9
+gefitinib,27.79072403541041,13,"11,13,14,15,16,17,19,21,22,3,6,7,9",17,av_malformation_mixed,8,1,347,KNOWN,EGFR inhibitor,361.3
+radicicol,31.802224581894507,11,"0,1,10,11,14,2,20,5,6,7,9",5,av_malformation_mixed,1,1,10,KNOWN,HSP90 inhibitor,349.8
+LDN-193189,31.498842741902013,10,"0,10,19,2,20,21,3,4,5,6",5,av_malformation_mixed,1,0,9,KNOWN,BMP receptor ALK2/ALK3 inhibitor,315.0
+PD-184352,26.236855908781585,8,"12,13,16,17,3,6,7,9",13,pericyte,0,0,1,NOVEL_TELANGIECTASIA,MEK1/2 inhibitor,314.8
+AT-7519,22.85374699833273,4,"14,19,4,6",6,lymphatic_EC,0,0,0,NOVEL_ALL,CDK1/2/4/6/9 inhibitor,274.2
+canertinib,30.085644882344624,9,"11,14,15,17,19,22,6,8,9",6,lymphatic_EC,0,1,7,KNOWN,Pan-EGFR inhibitor,270.8
+alvocidib,29.025440688533,8,"12,14,15,17,21,22,23,6",12,capillary_EC,3,0,20,KNOWN,CDK1/2/4/6/9 inhibitor (flavopiridol),232.2
+AZD-5438,25.735452393533677,3,"17,20,9",20,capillary_EC_mixed,0,0,0,NOVEL_ALL,CDK inhibitor,231.6
+AZD-7762,30.900589712992048,7,"0,1,10,18,2,5,6",5,av_malformation_mixed,1,0,0,KNOWN,CHK1/2 inhibitor,216.3
+selumetinib,25.34283019607079,8,"11,14,17,22,23,7,8,9",17,av_malformation_mixed,2,2,17,KNOWN,MEK1/2 inhibitor,202.7
+withaferin-a,31.70337822989021,6,"0,10,2,20,21,5",10,pericyte,1,1,40,KNOWN,NF-kB/HSP90 inhibitor,190.2
+BMS-387032,24.407154457804168,5,"12,15,21,4,7",21,capillary_EC_mixed,0,0,2,NOVEL_TELANGIECTASIA,unknown,183.1
+SB590885,24.26396914858114,2,"0,2",0,arterial_EC,0,0,0,NOVEL_ALL,unknown,145.6
+XMD-1150,23.28561388592765,2,"1,2",1,arterial_EC,0,0,0,NOVEL_ALL,ERK5 inhibitor,139.7
+I-BET151,21.241731624614324,2,"1,2",1,arterial_EC,0,0,0,NOVEL_ALL,BET bromodomain inhibitor,127.5
+chelerythrine chloride,24.47072031923188,3,"10,11,8",10,pericyte,0,0,2,NOVEL_TELANGIECTASIA,PKC inhibitor,110.1
+mocetinostat,24.436529037772345,3,"21,23,4",21,capillary_EC_mixed,0,0,3,NOVEL_TELANGIECTASIA,unknown,110.0
+AZD-8330,17.849778488286557,2,"22,9",9,venous_EC,0,0,0,NOVEL_ALL,MEK1/2 inhibitor,107.1
+geldanamycin,26.03356901829722,4,"13,14,21,3",3,pericyte,4,3,54,KNOWN,HSP90 inhibitor,104.1
+PLX-4720,25.120000890904663,4,"12,13,3,4",3,pericyte,0,1,6,KNOWN,BRAF V600E inhibitor,100.5
+BI-2536,31.802224581894507,3,"1,10,5",5,av_malformation_mixed,2,0,2,KNOWN,PLK1 inhibitor,95.4
+celastrol,27.56787270991836,3,"0,1,10",10,pericyte,0,3,78,KNOWN,NF-kB/HSP90 inhibitor,82.7
+THZ-2-98-01,13.496603184110407,2,"22,4",4,pericyte_mixed,0,0,0,NOVEL_ALL,unknown,81.0
+JW-7-24-1,26.692379613406903,1,5,5,av_malformation_mixed,0,0,0,NOVEL_ALL,unknown,80.1
+saracatinib,21.27220878021403,3,"0,1,18",0,arterial_EC,0,1,15,KNOWN,SRC/ALK2 dual inhibitor,63.8
+afatinib,19.330625715628887,3,"11,7,8",11,capillary_EC_mixed,1,0,49,KNOWN,Pan-EGFR inhibitor,58.0
+WH-4-025,16.974762178112794,1,4,4,pericyte_mixed,0,0,0,NOVEL_ALL,unknown,50.9
+QL-X-138,14.95802187112507,1,8,8,pericyte,0,0,0,NOVEL_ALL,unknown,44.9
+KIN001-043,14.670274461779185,1,4,4,pericyte_mixed,0,0,0,NOVEL_ALL,unknown,44.0
+HG-6-64-01,13.496603184110407,1,4,4,pericyte_mixed,0,0,0,NOVEL_ALL,unknown,40.5
+quizartinib,19.39105062582684,2,"1,18",1,arterial_EC,2,0,0,KNOWN,unknown,38.8
+lapatinib,18.248088825382197,2,"22,9",9,venous_EC,2,2,113,KNOWN,EGFR/HER2 dual inhibitor,36.5
+JNK-9L,11.210252256771396,1,23,23,venous_EC,0,0,0,NOVEL_ALL,unknown,33.6
+dovitinib,21.27220878021403,1,0,0,arterial_EC,0,0,25,NOVEL_TELANGIECTASIA,unknown,31.9
+OSI-930,17.763466242684594,1,2,2,arterial_EC_mixed,0,0,3,NOVEL_TELANGIECTASIA,unknown,26.6
+entinostat,12.521602278278232,2,"23,4",4,pericyte_mixed,3,0,17,KNOWN,unknown,25.0
+pelitinib,16.141808410007318,1,8,8,pericyte,0,0,2,NOVEL_TELANGIECTASIA,Pan-EGFR inhibitor,24.2
+BMS-345541,20.59353641569854,1,12,12,capillary_EC,0,1,5,KNOWN,unknown,20.6
+linifanib,13.443531251020236,1,8,8,pericyte,0,0,25,NOVEL_TELANGIECTASIA,VEGFR/PDGFR inhibitor,20.2
+foretinib,11.129391503564475,1,23,23,venous_EC,0,0,13,NOVEL_TELANGIECTASIA,MET/VEGFR2 inhibitor,16.7
+ruxolitinib,15.236566341295369,1,8,8,pericyte,3,16,32,KNOWN,unknown,15.2
+trametinib,13.443531251020236,1,8,8,pericyte,26,0,45,KNOWN,MEK1/2 inhibitor,13.4
+dinaciclib,13.349455019010614,1,22,22,pericyte,1,0,2,KNOWN,unknown,13.3
+vorinostat,13.091757861147228,1,8,8,pericyte,7,0,99,KNOWN,unknown,13.1
+nilotinib,11.062850412975267,1,18,18,capillary_EC_mixed,1,17,34,KNOWN,BCR-ABL inhibitor,11.1
+dacomitinib,11.053169766597422,1,18,18,capillary_EC_mixed,1,0,12,KNOWN,unknown,11.1
