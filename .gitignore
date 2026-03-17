@@ -1,0 +1,16 @@
+# Data files
+data/raw/GSE138669/*.h5
+data/processed/*.h5ad
+data/processed/lincs_results_raw.csv
+# Python
+__pycache__/
+*.py[cod]
+# Jupyter
+.ipynb_checkpoints/
+# OS
+.DS_Store
+Thumbs.db
+# Logs
+logs/*.log
+# Keep .gitkeep
+!**/.gitkeep
